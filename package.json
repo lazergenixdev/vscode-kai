@@ -1,0 +1,37 @@
+{
+	"name": "vscode-kai",
+	"displayName": "Kai Syntax Highlighting",
+	"description": "Syntax highlighting for Kai language",
+	"version": "0.0.1",
+	"engines": {
+		"vscode": "^1.103.0"
+	},
+	"categories": [
+		"Programming Languages"
+	],
+	"contributes": {
+		"languages": [
+			{
+				"id": "kai",
+				"aliases": [
+					"Kai",
+					"kai"
+				],
+				"extensions": [
+					".kai"
+				],
+				"configuration": "./language-configuration.json"
+			}
+		],
+		"grammars": [
+			{
+				"language": "kai",
+				"scopeName": "source.kai",
+				"path": "./syntaxes/jai.tmLanguage"
+			}
+		]
+	},
+	"__metadata": {
+		"size": 39741
+	}
+}
